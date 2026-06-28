@@ -1,0 +1,11 @@
+/shelf/
+/workspace.xml
+.idea/
+*.iml
+out/
+*.iws
+target/
+.gradle/
+**/build/
+.DS_Store
+Thumbs.db
